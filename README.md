@@ -6,6 +6,10 @@ Aplicación Android en español para organizar citas y horarios de medicamentos.
 
 ## Probar la aplicación
 
+**[Descargar APK de ensayo para Android](https://github.com/Yuuki-2026/salud-digital-adulto-mayor/raw/refs/heads/main/apk/Salud_Digital_DEMO.apk)** · ARM64 y x86_64 · 36,3 MiB · modo local sin configuración de Firebase.
+
+SHA-256 de la APK `78589fd846b27b4c45c78e1dee5d062b97bba5bfc5c6f5cc8bc7601d4b643ec2`
+
 La versión DEMO funciona en memoria. Crea una cuenta ficticia con un correo de ejemplo y una contraseña de ocho caracteres o más. Agrega una cita y un medicamento, vuelve al tablero y comprueba qué cambia al completar la cita o desactivar el medicamento. Puedes cerrar sesión y volver a entrar mientras siga abierto el proceso. Al detener la aplicación se pierden los datos locales.
 
 Usa exclusivamente datos ficticios. La aplicación no prescribe, recalcula dosis ni proporciona recordatorios en segundo plano.
