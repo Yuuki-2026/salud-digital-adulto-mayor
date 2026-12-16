@@ -1,0 +1,52 @@
+# Flutter y Dart
+.dart_tool/
+.packages
+build/
+.flutter-plugins
+.flutter-plugins-dependencies
+*.iml
+.idea/
+.vscode/
+
+# Android
+android/.gradle/
+android/local.properties
+android/key.properties
+android/app/*.jks
+android/app/*.keystore
+*.jks
+*.keystore
+
+# Firebase y secretos
+# El docente entrega google-services.json en el laboratorio; no se versiona.
+android/app/google-services.json
+google-services.json
+.env
+.env.*
+*.pem
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+
+# Evidencias locales
+docs/evidencias/*.mp4
+docs/evidencias/*.mov
+
+# Caché local de FVM y Kotlin
+.fvm/
+android/.kotlin/
+
+# Entregas, compilados y configuración local
+*.apk
+*.aab
+*.zip
+*.mp4
+*.log
+*.p12
+*.key
+*serviceAccount*.json
+*firebase-adminsdk*.json
+.firebaserc
+.firebase/
+android/app/src/main/java/io/flutter/plugins/GeneratedPluginRegistrant.java

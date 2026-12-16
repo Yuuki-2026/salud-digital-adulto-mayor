@@ -1,0 +1,43 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function propio(uid) {
+      return request.auth != null && request.auth.uid == uid;
+    }
+    function texto(valor, limite) {
+      return valor is string && valor.size() <= limite && valor.matches('.*[^\\s].*');
+    }
+    function registro(d) {
+      return d.creadoEn is timestamp && d.actualizadoEn == request.time;
+    }
+    function cita(d) {
+      return d.keys().hasOnly(['especialidad','fechaHora','nota','estado','creadoEn','actualizadoEn'])
+        && texto(d.especialidad,80) && d.fechaHora is timestamp
+        && (d.get('nota',null) == null || d.nota is string)
+        && d.estado in ['programada','completada'] && registro(d);
+    }
+    function medicamento(d) {
+      return d.keys().hasOnly(['nombre','dosis','proximaToma','frecuenciaHoras','activo','creadoEn','actualizadoEn'])
+        && texto(d.nombre,80) && texto(d.dosis,40) && d.proximaToma is timestamp
+        && d.frecuenciaHoras is int && d.frecuenciaHoras in [8,12,24]
+        && d.activo is bool && registro(d);
+    }
+    match /usuarios/{uid}/citas/{id} {
+      allow read, delete: if propio(uid);
+      allow create: if propio(uid) && cita(request.resource.data)
+        && request.resource.data.creadoEn == request.time;
+      allow update: if propio(uid) && cita(request.resource.data)
+        && request.resource.data.creadoEn == resource.data.creadoEn;
+    }
+    match /usuarios/{uid}/medicamentos/{id} {
+      allow read, delete: if propio(uid);
+      allow create: if propio(uid) && medicamento(request.resource.data)
+        && request.resource.data.creadoEn == request.time;
+      allow update: if propio(uid) && medicamento(request.resource.data)
+        && request.resource.data.creadoEn == resource.data.creadoEn;
+    }
+    match /{ruta=**} {
+      allow read, write: if false;
+    }
+  }
+}

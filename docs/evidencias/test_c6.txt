@@ -1,0 +1,29 @@
+Flutter 3.47.2 · Dart 3.13.2 · copia local de prueba
+00:00 +0: loading test/accesibilidad_test.dart
+00:00 +0: test/accesibilidad_test.dart: Contraste del texto de las superficies principales en los cuatro temas
+00:00 +1: test/accesibilidad_test.dart: Menú ampliado con nombres visibles y selección al 200 %
+00:01 +2: test/accesibilidad_test.dart: Menú ampliado con nombres visibles y selección al 200 %
+00:01 +3: test/accesibilidad_test.dart: Menú ampliado con nombres visibles y selección al 200 %
+00:01 +4: test/accesibilidad_test.dart: Menú ampliado con nombres visibles y selección al 200 %
+00:01 +5: test/accesibilidad_test.dart: Menú ampliado con nombres visibles y selección al 200 %
+00:01 +6: test/accesibilidad_test.dart: Menú ampliado con nombres visibles y selección al 200 %
+00:01 +7: test/accesibilidad_test.dart: Menú ampliado con nombres visibles y selección al 200 %
+00:01 +8: test/accesibilidad_test.dart: Menú ampliado con nombres visibles y selección al 200 %
+00:01 +9: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:01 +10: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:01 +11: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:02 +12: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:02 +13: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:02 +14: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:03 +15: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:03 +16: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:04 +17: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:05 +18: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:05 +19: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:05 +20: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:05 +21: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:06 +22: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:07 +23: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:08 +24: test/flujo_test.dart: Agenda completa a 100.0% y aislamiento entre cuentas
+00:10 +25: test/flujo_test.dart: Agenda completa a 200.0% y aislamiento entre cuentas
+00:14 +26: All tests passed!
